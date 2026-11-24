@@ -1,0 +1,100 @@
+{
+  "n": 781,
+  "clusters": 25,
+  "flagged": 153,
+  "mae": {
+    "direct": 18.04481434058899,
+    "quotes": 22.485915492957748,
+    "trajectory": 20.522855313700383,
+    "review": 20.667797695262482,
+    "metamon": 20.530665813060182,
+    "no_change": 16.07554417413572,
+    "drift": 16.32696229576057
+  },
+  "comparisons": {
+    "quotes_minus_direct": {
+      "delta_mae": 4.441101152368758,
+      "ci95": [
+        2.7127387448840383,
+        6.242948902944453
+      ]
+    },
+    "trajectory_minus_quotes": {
+      "delta_mae": -1.9630601792573625,
+      "ci95": [
+        -3.4382558555337024,
+        -0.5846998757483343
+      ]
+    },
+    "review_minus_trajectory": {
+      "delta_mae": 0.1449423815620999,
+      "ci95": [
+        -0.022960038011403436,
+        0.3465916752759502
+      ]
+    },
+    "metamon_minus_review": {
+      "delta_mae": -0.13713188220230474,
+      "ci95": [
+        -0.42984689851107477,
+        0.11941591748902874
+      ]
+    },
+    "metamon_minus_drift": {
+      "delta_mae": 4.203703517299607,
+      "ci95": [
+        2.4535964403105064,
+        6.1030188270386505
+      ]
+    },
+    "quotes_minus_drift": {
+      "delta_mae": 6.158953197197175,
+      "ci95": [
+        3.6586623129462588,
+        8.68071569665158
+      ]
+    }
+  },
+  "fallbacks": {
+    "stance_v2": 139
+  },
+  "seconds": 1406.9427874,
+  "usage": {
+    "stance_v2": {
+      "calls": 5169,
+      "api_calls": 4411,
+      "in_tok": 1647683,
+      "out_tok": 121898
+    },
+    "direct": {
+      "calls": 781,
+      "api_calls": 781,
+      "in_tok": 979979,
+      "out_tok": 7806
+    },
+    "quotes_v2": {
+      "calls": 781,
+      "api_calls": 781,
+      "in_tok": 994824,
+      "out_tok": 9539
+    },
+    "trace_v2": {
+      "calls": 781,
+      "api_calls": 781,
+      "in_tok": 1044589,
+      "out_tok": 9951
+    },
+    "review_v2": {
+      "calls": 153,
+      "api_calls": 153,
+      "in_tok": 212314,
+      "out_tok": 2141
+    },
+    "metamon_v2": {
+      "calls": 153,
+      "api_calls": 153,
+      "in_tok": 216086,
+      "out_tok": 1854
+    }
+  }
+}
