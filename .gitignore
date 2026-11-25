@@ -11,3 +11,5 @@ __pycache__/
 # Локальные ответы модели и наблюдения с цитатами
 tom_work/results/qwen_test_*/local__*.jsonl
 tom_work/results/qwen_test_*/observations.jsonl
+tom_work/results/qwen_followup/local__*.jsonl
+tom_work/results/qwen_followup/server.*.log

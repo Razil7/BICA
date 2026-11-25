@@ -1,0 +1,98 @@
+{
+  "methods": {
+    "direct": {
+      "threshold": 0.9500000000000001,
+      "dev_fpr": 0.0,
+      "test_fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "test_recall": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n_positive": 50,
+      "n_negative": 50
+    },
+    "rule_without_belief": {
+      "threshold": 0.7250000000000001,
+      "dev_fpr": 0.03333333333333333,
+      "test_fpr": [
+        0.0,
+        0.0,
+        0.04,
+        0.06
+      ],
+      "test_recall": [
+        0.0,
+        0.0,
+        0.02,
+        0.08
+      ],
+      "n_positive": 50,
+      "n_negative": 50
+    },
+    "perspectives": {
+      "threshold": 0.7250000000000001,
+      "dev_fpr": 0.03333333333333333,
+      "test_fpr": [
+        0.0,
+        0.0,
+        0.04,
+        0.06
+      ],
+      "test_recall": [
+        0.0,
+        0.0,
+        0.02,
+        0.08
+      ],
+      "n_positive": 50,
+      "n_negative": 50
+    }
+  },
+  "comparisons": {
+    "direct_half_recall": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "direct_final_fpr": {
+      "delta": 0.06,
+      "ci95": [
+        0.0,
+        0.14
+      ]
+    },
+    "rule_without_belief_half_recall": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "rule_without_belief_final_fpr": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "max_rounding_delta": 0.0010000000000000009,
+  "changed_checkpoints_by_split": {
+    "dev": 0,
+    "test": 0
+  },
+  "fallbacks": {
+    "det_direct": 0,
+    "det_parse": 0,
+    "stance_v2": 16
+  }
+}
